@@ -1,0 +1,23 @@
+
+[
+  {
+    "id": 1,
+    "ticket": "Hi, I am Rahul. My payment application crashes whenever I generate an invoice. I need this fixed urgently because I have to send invoices today."
+  },
+  {
+    "id": 2,
+    "ticket": "My name is Priya. I purchased the Premium accounting software, but I was charged twice. Please help me get a refund."
+  },
+  {
+    "id": 3,
+    "ticket": "This is Arjun. I cannot log into my customer account even after resetting my password. I need access to my account."
+  },
+  {
+    "id": 4,
+    "ticket": "I am Sneha. The inventory management software is running slowly when I generate reports. It is affecting my daily work."
+  },
+  {
+    "id": 5,
+    "ticket": "Hello, I am Kiran. I want to update my registered email address in the CRM application. Please guide me."
+  }
+]
